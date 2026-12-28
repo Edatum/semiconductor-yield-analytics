@@ -4,7 +4,7 @@ A leak-free machine learning pipeline that ranks semiconductor production runs b
 
 **Decision this analysis enables:** which production runs to send to early probe re-testing before packaging and ATE screening, and how much confidence to place in that ranking when the process drifts over time.
 
-**[GitHub profile](https://github.com/Edatum)** · **[LinkedIn](https://www.linkedin.com/in/biengineer)** · **[This repository](https://github.com/Edatum/semiconductor-yield-analytics)**
+**[GitHub profile](https://github.com/Edatum)** · **[LinkedIn](https://www.linkedin.com/in/biengineer)** · **[This repository](https://github.com/Edatum/semiconductor-yield-analytics)** · [View Visual Case Study in Notion](https://eduardosafe.notion.site/Semiconductor-Yield-Prediction-and-Early-Defect-Detection-443713db351081708b5dc9eda345b72d) · [Full EdoAnalytics Portfolio](https://eduardosafe.notion.site/Portfolio-Eduardo-Santos-Flores-43a713db3510814eb1dae7df923ae284)
 
 ---
 
@@ -103,4 +103,4 @@ SECOM dataset, UCI Machine Learning Repository: McCann, M. and Johnston, A. (200
 
 ---
 
-**Eduardo Santos Flores** · EdoAnalytics · [LinkedIn](https://www.linkedin.com/in/biengineer) · [GitHub](https://github.com/Edatum)
+**Eduardo Santos Flores** · EdoAnalytics · [LinkedIn](https://www.linkedin.com/in/biengineer) · [GitHub](https://github.com/Edatum) · [Notion Portfolio](https://eduardosafe.notion.site/Portfolio-Eduardo-Santos-Flores-43a713db3510814eb1dae7df923ae284)
