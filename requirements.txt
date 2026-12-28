@@ -1,0 +1,12 @@
+# Core analysis (analyze_secom.py and semiconductor_yield_analytics.ipynb)
+numpy
+pandas
+scipy
+scikit-learn
+imbalanced-learn
+lightgbm
+matplotlib
+
+# Notebook environment
+jupyter
+ipython
